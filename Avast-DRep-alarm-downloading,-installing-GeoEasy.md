@@ -1,0 +1,2 @@
+András Sztermen has reported that Avast interrupted the connection to digikom.hu because of DRep infection. It is not a real virus warning, see https://forum.avast.com/index.php?topic=163221.0
+András reported next day he could install GeoEasy :)
