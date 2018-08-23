@@ -1,0 +1,1 @@
+New Windows portable binary release can be downloaded from the homepage of the project (http://digikom.hu/download/GeoEasydev303.zip). The unzipped portable version can be copied to a USB thumb drive and used from there without installation.
