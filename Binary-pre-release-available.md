@@ -1,3 +1,3 @@
 Regularly updated Windows binary pre-release is available from the home page (see http://digikom.hu/english/geo_easy_e.html).
 
-Please install the development version and report bugs. You can install more GeoEasy versions if you select different target directories. The last installed version will be available from menu and desktop icon. The other version can be started from the installation directory (GeoEasy.exe or GeoEasy64.exe)
+Please install the development version and report bugs. You can install more GeoEasy versions if you select different target directories. The last installed version will be available from menu and desktop icon. The other versions can be started from the installation directory (GeoEasy.exe or GeoEasy64.exe)
