@@ -4,8 +4,8 @@ Open a console window from the **Window** menu of the main window. Input your Tc
 
 Let's start with basic calculation. Input in the top line of the console window:
 
-`expr 4 + 5
-expr 100 * sin(5.0 / 200000.0)`
+`expr 4 + 5`
+`expr 100 * sin(5.0 / 200000.0)`
 
 In the Calculation results window you should get 
 
