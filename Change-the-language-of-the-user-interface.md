@@ -9,4 +9,4 @@ GeoEasy -lang hun
 The available languages in version 3.1 are eng/hun/ger. From version 3.1.1 _--lang_ parameter can also be used.
  
 In the thrid line of the geo_easy.msk file you can set the default language different from the
- OS language. Replace _default_ to any of the supported language.
+ OS language. Replace _default_ to any of the supported languages.
