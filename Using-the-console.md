@@ -32,3 +32,5 @@ To calculate the intersection of two lines given by a point and a bearing.
 The intersection point will be in the calculation results window:
 
 `31.10400420201746 40.977106498665322`
+
+You can even load a tcl script using the **File/Load tcl file** from the menu to execute a pre-written script.
