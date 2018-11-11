@@ -20,7 +20,7 @@ and add the Windows language code to _langCodes array in geo_Easy.msk
 array set langCodes {"040E" hun "0409" eng "0407" ger "405" cze}
 ```
 
-Start GeoEasy on a system where the default language is the new language you have added or start GeoEasy with the _--lang_ commangline switch to select the new language:
+Start GeoEasy on a system where the default language is the new language you have added or start GeoEasy with the _--lang_ command line switch to select the new language:
 
 ```
 GeoEasy --lang cze
