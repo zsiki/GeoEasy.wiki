@@ -1,4 +1,4 @@
-Make a copy of the geo_easy.eng file using the iso language code of the new language, for example for Czeh the file name should be geo_easy.cze.
+Make a copy of the geo_easy.eng file using the iso language code of the new language, for example for Czeh the file name should be geo_easy.cze. From version 3.1.1 language files are moved to _i18n_ directory.
 
 Open the new file in your favourite text editor (nano, vi, notepad++, etc.) and start the translation. The GeoEasy message file is a _tcl_ source file. You should translate the text between quotes in the assignment statements. In _tcl_ assignment statements start with _set_ reserved word.
 
