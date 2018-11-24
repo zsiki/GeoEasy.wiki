@@ -16,7 +16,7 @@ Add the new language to the _geoLangs_ array in the geo_easy.msg:
 array set geoLangs {hun hu eng {en us} ger {ge de} cze {cs}
 ```
 
-and add the Windows language code to _langCodes array in geo_Easy.msk
+and add the Windows language code to _langCodes array in geo_easy.msk
 
 ```
 array set langCodes {"040E" hun "0409" eng "0407" ger "405" cze}
