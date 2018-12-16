@@ -8,4 +8,4 @@ You can install more GeoEasy versions if you select different target directories
 
 ### For Linux users:
 
-Extract files from the Gizi_xxx_devLinux.tgz file to any target directory, change to that directory and start GeoEasy.
+Extract files from the Gizi_xxx_devLinux.tgz file to any target directory, change to that directory and start GeoEasy. Be careful, the debian install package (geoeasy\_3._x.x-distro_\_all.deb) will overwrite the previously installed version.
