@@ -33,4 +33,5 @@ The intersection point will be in the calculation results window:
 
 `31.10400420201746 40.977106498665322`
 
-You can even load a tcl script using the **File/Load tcl file** from the menu to execute a pre-written script.
+You can even load a tcl script using the **File/Load tcl file** from the menu of the console window to execute a pre-written scripts or you can specify one or more tcl scripts in the command line to execute after initialization of GeoEasy.
+
