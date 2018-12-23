@@ -1,8 +1,8 @@
 From version 3.1.1 besides GeoEasy data sets, tcl scripts can be specified from the command line. These scripts are executed after initialization in the order you define them. This may be a smart alternative to customize _geo\_easy.msk_.
  
-If you customize _geo\_easy.msk file your changes are lost after the installation of a new version. While your startup script can be in any folder on your machine and easier to preserve it.
+If you customize _geo\_easy.msk_ file, your changes are lost after the installation of a new version. While your startup script can be in any folder on your machine and easier to preserve.
 
-For example if you would like two decimals in the **Calculation results** window create the following script and add it the command line.
+For example if you would like two decimals in the **Calculation results** window create the following script and add it to the command line.
 
 > # startup.tcl file for GeoEasy
 > global decimals
