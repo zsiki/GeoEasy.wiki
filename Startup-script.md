@@ -10,7 +10,7 @@ For example if you would like two decimals in the **Calculation results** window
 >
 > set decimals 2
 
-And start GeoEasy on Linux:
+And start GeoEasy on Linux (depending on your installation style):
 
 > ./geo_easy.tcl startup.tcl         _or_
 >
