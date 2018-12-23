@@ -5,6 +5,7 @@ If you customize _geo\_easy.msk_ file, your changes are lost after the installat
 For example if you would like two decimals in the **Calculation results** window create the following script and add it to the command line.
 
 > \# startup.tcl file for GeoEasy
+>
 > global decimals
 >
 > set decimals 2
@@ -12,7 +13,9 @@ For example if you would like two decimals in the **Calculation results** window
 And start GeoEasy on Linux:
 
 > ./geo_easy.tcl startup.tcl         _or_
+>
 > GeoEasy startup.tcl                _or_
+>
 > geoeasy startup.tcl
 
 In case of Windows customize the desktop icon of GeoEasy and add your start up script.
