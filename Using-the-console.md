@@ -35,3 +35,42 @@ The intersection point will be in the calculation results window:
 
 You can even load a tcl script using the **File/Load tcl file** from the menu of the console window to execute a pre-written scripts or you can specify one or more tcl scripts in the command line to execute after initialization of GeoEasy.
 
+Let's try to write a script to swap horizontal coordinates in a loaded dataset. As the script will be longer, it  will be stored in file _swapxy.tcl_.
+
+```
+#
+# GeoEasy utility to swap horizontal coordinates
+proc SwapXY {dataset} {
+    global geoChanged
+    upvar #0 ${dataset}_coo coo
+
+    if {! [info exists coo]} {
+        GeoLog "Dataset not loaded $dataset"
+        return
+    }
+    foreach pn [array names coo] {
+        upvar #0 ${dataset}_coo($pn) coo_rec
+        set prelim 0
+        set east [GetVal 38 $coo_rec]
+        set north [GetVal 37 $coo_rec]
+        if {$east == ""} {
+            # try preliminary coords
+            set east [GetVal 138 $coo_rec]
+            set north [GetVal 137 $coo_rec]
+            set prelim 1
+        }
+        if {$east != "" && $north != ""} {
+            set coo_rec [DelVal {38 138} $coo_rec]
+            set coo_rec [DelVal {37 137} $coo_rec]
+            lappend coo_rec [list [expr {$prelim * 100 + 38}] $north]
+            lappend coo_rec [list [expr {$prelim * 100 + 37}] $east]
+            set geoChanged($dataset) 1
+        }
+    }
+}
+```
+After saving the script above into _swapxy.tcl_, please load test1 data set from _demodata_ folder. Open the console window, load the script (_File/Load tclscript_ from the menu) and enter the following command:
+
+`SwapXY test1`
+
+You have to open or refresh coordinate window to see the effect of the script.
