@@ -1,1 +1,2 @@
-New Windows portable binary release can be downloaded from the homepage of the project (http://digikom.hu/download/GeoEasydev303.zip). The unzipped portable version can be copied to a USB thumb drive and used from there without installation.
+New Windows portable binary release can be downloaded from the homepage of the project (http://digikom.hu/download/GeoEasy_version_.zip). The unzipped portable version can be copied to a folder onyour computer or a USB thumb drive and used from there without installation. In the portable version the GPX and KML export will not work until you set an enviroment variable:
+setx PROJ_LIB=_installation-folder-of-GeoEasy_
