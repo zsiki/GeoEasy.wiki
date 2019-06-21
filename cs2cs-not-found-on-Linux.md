@@ -1,4 +1,4 @@
-cs2cs (a command line utility of the proj library) is used to export to other spatial reference system. In the default configuration(because of easy usage on Windows) _cs2cs_ executable is searched in the GeoEasy installation directory and not found. You should edit geo_easy.msk (GeoEasy configuration) change the line:
+_cs2cs_ (a command line utility of the proj library) is used to export to other spatial reference system. In the default configuration (because of easy usage on Windows) _cs2cs_ executable is searched in the GeoEasy installation directory and not found. You should edit geo_easy.msk (GeoEasy configuration) change the line:
 
 ```
 set cs2csProg {./cs2cs}
