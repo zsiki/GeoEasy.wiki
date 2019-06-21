@@ -1,4 +1,4 @@
-Regularly updated Windows binary pre-release is available from the home page (see http://digikom.hu/english/geo_easy_e.html).
+Regularly updated Linux/Windows binary pre-releases are available from the home page (see http://digikom.hu/english/geo_easy_e.html).
 
 Please install the development version and report bugs in the issue tracker. 
 
