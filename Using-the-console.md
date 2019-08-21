@@ -25,6 +25,11 @@ The result is:
 
 `  7-35-20`
 
+Or decimal degrees to DMS:
+
+`DMS [D2Rad 43.675]`
+
+` 43-40-30`
 To calculate the intersection of two lines given by a point and a bearing.
 
 `Intersec 10 20 50 17 [DMS2Rad 45-10-22] [DMS2Rad 321-45-32]`
