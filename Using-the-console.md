@@ -30,6 +30,7 @@ Or decimal degrees to DMS:
 `DMS [D2Rad 43.675]`
 
 ` 43-40-30`
+
 To calculate the intersection of two lines given by a point and a bearing.
 
 `Intersec 10 20 50 17 [DMS2Rad 45-10-22] [DMS2Rad 321-45-32]`
@@ -37,7 +38,7 @@ To calculate the intersection of two lines given by a point and a bearing.
 The intersection point will be in the calculation results window:
 
 `31.10400420201746 40.977106498665322`
-
+ 43-40-30
 You can even load a tcl script using the **File/Load tcl file** from the menu of the console window to execute a pre-written scripts or you can specify one or more tcl scripts in the command line to execute after initialization of GeoEasy.
 
 Let's try to write a script to swap horizontal coordinates in a loaded dataset. As the script will be longer, it  will be stored in file _swapxy.tcl_.
