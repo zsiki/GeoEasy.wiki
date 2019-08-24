@@ -25,4 +25,4 @@ The graphic window when line are turn on (Comands/Lines from the menu)
 The exported DXF file in LibreCAD
 ![CAD drawing](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png)
 
-Please note the b1 and b2 layers in the CAD drawing, first part of the code is used for layer name in DXF export if the use codes in layer names.
+Please note the b1 and b2 layers in the CAD drawing, first part of the code is used for layer name in DXF export if the _Point code to layer_ option turned on in the _DXF export parameters_ dialog box.
