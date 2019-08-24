@@ -23,6 +23,6 @@ The graphic window when line are turn on (Comands/Lines from the menu)
 ![graphic window](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework2.png)
 
 The exported DXF file in LibreCAD
-[CAD drawing](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png)
+![CAD drawing](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png)
 
 Please note the b1 and b2 layers in the CAD drawing, first part of the code is used for layer name in DXF export if the use codes in layer names.
