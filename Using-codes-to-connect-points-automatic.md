@@ -20,7 +20,9 @@ The corners of two building were measured:
 ![field-book](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework1.png)
 
 The graphic window when line are turn on (Comands/Lines from the menu)
-https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework2.png
+![graphic window](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework2.png)
 
 The exported DXF file in LibreCAD
-https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png
+[CAD drawing](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png)
+
+Please note the b1 and b2 layers in the CAD drawing, first part of the code is used for layer name in DXF export if the use codes in layer names.
