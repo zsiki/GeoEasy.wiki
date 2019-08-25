@@ -14,7 +14,7 @@ regLineStart "\_st$" - that means code ends with "\_st", when a code match to th
 regLineCont "\_co$" - that means code ends with "\_co", next point on line where first part of the code is the same
 regLineEnd "\_en$" - that means code ends with "\_en", end point of line where first part of the code is the same
 
-# An small example for multilineworks (see src/demodata/multilinework.geo)
+## An small example for multilineworks (see src/demodata/multilinework.geo)
 
 The corners of two building were measured:
 ![field-book](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework1.png)
