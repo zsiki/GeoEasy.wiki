@@ -26,3 +26,7 @@ The exported DXF file in LibreCAD
 ![CAD drawing](https://raw.githubusercontent.com/zsiki/GeoEasy/master/doc/wiki_images/multilinework3.png)
 
 Please note the b1 and b2 layers in the CAD drawing, first part of the code is used for layer name in DXF export if the _Point code to layer_ option turned on in the _DXF export parameters_ dialog box.
+
+## Update
+
+From the 3.1.2 version a new code was introduced for multilinework _regLineClose_ to connect this endpoint to the first point. Use this _regLineClose_ code instead of _regLineEnd_ if a closed polyline to be drawn.
