@@ -80,3 +80,5 @@ After saving the script above into _swapxy.tcl_, please load test1 data set from
 `SwapXY test1`
 
 You have to open or refresh coordinate window to see the effect of the script.
+
+Sample scripts will be available in the _procs_ directory on GitHub.
