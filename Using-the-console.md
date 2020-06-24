@@ -41,6 +41,11 @@ The intersection point will be in the calculation results window:
  43-40-30
 You can even load a tcl script using the **File/Load tcl file** from the menu of the console window to execute a pre-written scripts or you can specify one or more tcl scripts in the command line to execute after initialization of GeoEasy.
 
+If you would like to use more command in the same context (e.g. using global variable) enter your commands separated by semicolon. For example to list the loaded geo datasets in the Calculation results window:
+
+`global geoLoaded; GeoLog1 $geoLoaded`
+
+You can extend the functionality of GeoEasy writing and loading tcl functions (proc) which are executed when you call them.
 Let's try to write a script to swap horizontal coordinates in a loaded dataset. As the script will be longer, it  will be stored in file _swapxy.tcl_.
 
 ```
