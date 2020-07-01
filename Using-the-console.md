@@ -1,4 +1,4 @@
-The new Tcl console in version 3.1 enables users to make calculations using the functions of GeoEasy.
+The new Tcl console in version 3.1 enables users to make calculations using the functions of GeoEasy. The documentation of tcl procs can be found here: http://www.digikom.hu/tcldoc
 
 Open a console window from the **Window** menu of the main window. Input your Tcl command into the entry widget at the top of the console window. In the main part of the console the previous commands are visible. The command have to be finished by **Enter** key. The result of your command is visible in the calculation results window.
 
