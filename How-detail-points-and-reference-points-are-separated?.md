@@ -20,6 +20,13 @@ Examples of point IDs that match the regexp above:
 * 675-1
 * 870-a1
 
+Examples of point IDs that don't match the regexp:
+
+12/
+54-
+A23
+12.4
+
 You can customize detailreg variable if you are familiar with regexp. For example to accept any point ID for detail point use the following regexp:
 
 `set detailreg {.}`
