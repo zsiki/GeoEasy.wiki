@@ -6,9 +6,15 @@ Starting GeoEasy from the command line you can select the language using command
 GeoEasy --lang hun
 ```
 
-The available languages in version 3.1.1 are eng/hun/ger/cze/rus. From version 3.1.1 _--lang_ parameter can also be used.
+The available languages in version 3.1.3 are eng/hun/ger/cze/rus/esp. From version 3.1.1 _--lang_ parameter can also be used.
  
-In the third line of the geo_easy.msk file you can set the default language different from the
- OS language. Replace _default_ to any of the supported languages.
+In the geo_easy.msk file you can set the default language different from the
+ OS language. Replace _default_ to any of the supported languages in the 
+
+```
+set geoLang {default}
+```
+
+line.
 
 **Update** The _-lang_ command line switch is depricated please use _--lang_.
